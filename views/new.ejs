@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/style2.css">
+    <title>New Post</title>
+</head>
+<body>
+    <h1>Create a New Post</h1>
+    <form action="/post" method="POST">
+        <label for="title">Title:</label><br>
+        <input type="text" id="title" name="title" required placeholder="Enter title of post"><br><br>
+        
+        <label for="username">Username:</label><br>
+        <input type="text" id="username" name="username" placeholder="Enter your username"><br><br>
+        
+        <label for="content">Content:</label><br>
+        <textarea id="content" name="content" required placeholder="Enter your content"></textarea><br><br>
+        
+        <button type="submit">Submit</button>
+    </form>
+    <button id="goBackBtn" class="btn">Go Back</button>
+    <script src="/app.js"></script>
+</body>
+</html>
